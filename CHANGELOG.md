@@ -2,6 +2,12 @@
 
 Cada edição identifica mudanças no protocolo e seus efeitos sobre adaptações. Versões de templates são declaradas em `release.json` na tag correspondente. Implementações locais mantêm suas próprias versões.
 
+## Não publicado
+
+### Proposta em avaliação
+
+- [Autodiagnóstico](docs/autodiagnostico.md): 18 perguntas em linguagem simples sobre infraestrutura, governança e cultura, com pontuação por bloco, faixas de leitura e um próximo passo para cada faixa. O agrupamento e as faixas ainda não foram reconciliados com a metodologia canônica; não altera o processo, os contratos nem os templates `0.1.0`.
+
 ## 0.1.0 — 2026-10-16
 
 Primeira referência pública documental da Supernova Labs para governança e evolução de capacidades coletivas com IA. Tag: `v0.1.0`.

@@ -35,6 +35,7 @@ Cada organização define seus critérios de promoção, workflow, cadência, pa
 | [Fotografia](docs/fotografia.md) | Saber o que o artefato precisa mostrar, independentemente da interface. |
 | [Adaptação](docs/adaptacao.md) | Produzir e testar skills contextualizadas no ambiente do time. |
 | [Templates](templates/README.md) | Construir as três skills e registrar escolhas de adoção. |
+| [Autodiagnóstico](docs/autodiagnostico.md) | Responder 18 perguntas sobre infraestrutura, governança e cultura e descobrir o próximo passo do time (proposta em avaliação). |
 | [Preparação ampliada](docs/preparacao-ampliada.md) | Examinar proposta experimental de estudo, comentários e revisão do briefing. |
 
 ## Para agentes
