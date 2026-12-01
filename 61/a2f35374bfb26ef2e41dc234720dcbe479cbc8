@@ -1,0 +1,19 @@
+.github/CODEOWNERS
+  s_22abc65673f408::t_a38884530e6b99 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61a2f35374bfb26ef2e41dc234720dcbe479cbc8",
+  "prompts": {},
+  "sessions": {
+    "s_22abc65673f408": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14586-1aef-7453-8e76-28de1185c6bc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Luis Novo <lfnovo@gmail.com>"
+    }
+  }
+}
